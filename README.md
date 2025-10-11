@@ -2,7 +2,7 @@
 
 # Stargate-Bukkit
 
-`Supporting MC 1.20.6+ in the Bukkit Ecosystem`
+`Supporting MC 1.21.9+ in the Bukkit Ecosystem`
 
 > [!WARNING]
 >
